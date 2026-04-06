@@ -1,1 +1,1 @@
-Homework project
+School project
